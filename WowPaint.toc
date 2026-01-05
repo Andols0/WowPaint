@@ -1,0 +1,8 @@
+## Interface: 110207
+## Title: WowPaint
+## Notes: Paint
+## Author: Andols
+## SavedVariables: WowPaintSave
+
+embeds.xml
+WowPaint.lua

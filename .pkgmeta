@@ -1,0 +1,5 @@
+package-as: WowPaint
+
+externals:
+ Libs/LibStub: https://repos.wowace.com/wow/libstub/trunk
+ Libs/PaintBoxThingy: https://repos.curseforge.com/wow/paintboxthingy/trunk
